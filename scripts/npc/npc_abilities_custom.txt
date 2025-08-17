@@ -1,0 +1,343 @@
+// Dota Heroes File
+"DOTAAbilities"
+{
+	"Version"		"1"
+
+	"riki_sny"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_sny"    	
+		"AbilityTextureName"      		"sny_yasha"
+    	
+		//"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"MaxLevel"						"2"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.0 0.0 0.0"
+		
+		"AbilityCooldown"				"1"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"175"
+		
+		"AbilityValues"
+		{
+			"Yasha_Agility"
+			{
+				"value"				"16"
+			}			
+			"Yasha_AS"
+			{
+				"value"				"15"
+			}		
+			"Yasha_MS"
+			{
+				"value"				"10"
+			}
+			
+			"Sange_Strength"
+			{
+				"value"				"16"
+			}			
+			"Sange_ResAmp"
+			{
+				"value"				"20"
+			}	
+			"Sange_SlowRes"
+			{
+				"value"				"20"
+			}
+			
+			"Yasha_OutgoingDamage_per_Stack"
+			{
+				"value"				"4.0"
+			}
+			"Sange_DamageReduction_per_Stack"
+			{
+				"value"				"1.0"
+			}
+			"Sange_StatusResist_per_Stack"
+			{
+				"value"				"3.0"
+			}
+			
+			
+			"Max_Stacks_Yasha"
+			{
+				"value"				"75"
+			}			
+			"Max_Stacks_Sange"
+			{
+				"value"				"25"
+			}
+			
+			"CastBehaviorExtra"		"0 1"
+		}
+	}
+	"riki_autotrick"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_autotrick"    	
+		"AbilityTextureName"      		"autotricks"
+    	
+		//"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		//"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		//"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		//"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"3"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.0 0.0 0.0"
+		
+		"AbilityCooldown"				"70 60 50"
+		"AbilityManaCost"				"0"
+		
+		"IsBreakable"					"0"
+		
+		
+		"AbilityValues"
+		{
+			"proc_threshold"
+			{
+				"value"				"20"
+			}
+			"invul_duration"
+			{
+				"value"				"4 5 6"
+			}	
+			"lifesteal"
+			{
+				"value"				"50 100 150"
+			}	
+			"AbilityCastRange"
+			{
+				"value"							"450"
+				"affected_by_aoe_increase"		"1"
+			}
+		}
+	}
+	"riki_killer_sense"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_killer_sense"    	
+		"AbilityTextureName"      		"sense_on"
+    	
+		//"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		//"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		//"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		//"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"3"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.0 0.0 0.0"
+		
+		"AbilityCooldown"				"40 40 20"
+		"AbilityManaCost"				"0 0 0"
+		"AbilityCastRange"				"999999"
+		
+		"IsBreakable"					"0"
+		
+		
+		"AbilityValues"
+		{
+			"visibility_bonusMS"
+			{
+				"value"				"20"
+			}		
+		}
+	}	
+	"riki_assassinate"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_assassinate"    	
+		"AbilityTextureName"      		"assassinate"
+    	
+		//"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		//"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		//"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		//"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+		//"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"MaxLevel"						"2"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.4 0.4"
+		//"AbilityChannelTime" 			"1.5 1.0"
+		
+		"AbilityCooldown"				"120 90"
+		"AbilityManaCost"				"50 0"
+		"AbilityCastRange"				"0"
+		
+		
+		"AbilityValues"
+		{
+			"Negative_AS_PCT"
+			{
+				"value"				"75"
+			}
+			"AbilityDuration"				
+			{
+				"value"				"2.0 3.0"
+			}
+			"MaxAttacks"				
+			{
+				"value"				"1 999"
+			}
+			"BackAngle"				
+			{
+				"value"				"105"
+			}
+			"Fail"				
+			{
+				"value"				"30"
+			}
+		}
+	}	
+	"tower_riki"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/tower_riki"  
+		"AbilityTextureName"      		"tower_riki"  	
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"1"
+		
+		"AbilityCastPoint"				"0.0"
+		//"AbilityChannelTime" 			"1.5 1.0"
+		
+		"AbilityCooldown"				"0"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"0"
+		
+		
+		"AbilityValues"
+		{
+			"MagicResist"
+			{
+				"value"				"75"
+			}			
+			"BackDamage"
+			{
+				"value"				"400"
+			}
+		}
+	}		
+	"tower_dart"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/tower_dart"  
+		"AbilityTextureName"      		"Sleeping_Dart"  	
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"1"
+		
+		"AbilityCastPoint"				"0.0"
+		
+		"AbilityCooldown"				"5"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"0"
+		
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		
+		"AbilityValues"
+		{
+			"WakeUpDamage"
+			{
+				"value"				"200"
+			}				
+			"Damage"
+			{
+				"value"				"150"
+			}				
+			"Slow"
+			{
+				"value"				"30"
+			}		
+			"SlowDuration"
+			{
+				"value"				"4"
+			}	
+			"SleepDuration"
+			{
+				"value"				"3"
+			}
+		}
+	}	
+	"riki_crowd"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_crowd"    	
+		"AbilityTextureName"      		"crowd"
+    			
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"1"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.0"
+		
+		"AbilityCooldown"				"1.0"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"900"
+		
+		
+		"IsBreakable"					"0"
+		
+		
+		"AbilityValues"
+		{
+			"Duration"
+			{
+				"value"				"6"
+			}
+			"Cooldown"
+			{
+				"value"				"90"
+			}	
+		}
+	}
+	"riki_abyssal_style"
+	{
+		"BaseClass"                     "ability_lua"
+    	"ScriptFile"                    "abilities/riki_abyssal_style"    	
+		"AbilityTextureName"      		"abyssal_style"
+    			
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"1"
+		"LevelsBetweenUpgrades"  		"99"
+		"RequiredLevel"         		"99"
+		
+		"AbilityCastPoint"				"0.0"
+		
+		"AbilityCooldown"				"34.0"
+		"AbilityManaCost"				"0"
+		"AbilityCastRange"				"150"
+		
+		
+		"IsBreakable"					"0"
+		
+		
+		"AbilityValues"
+		{
+			"BashDuration"				"1.6"
+			
+			"MantaDuration"				"20"
+			"MantaIncomingDamage"		"300"
+			"MantaOutgoingDamage"		"33"
+			"MantaInvulnerability"		"0.1"
+		}
+	}
+}
